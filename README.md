@@ -1,0 +1,1 @@
+This branch only holds the current address of the clip download helper (worker.json). The site reads it. Do not merge.
