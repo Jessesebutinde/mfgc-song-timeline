@@ -37,6 +37,7 @@ textarea{resize:vertical;line-height:1.45}
 .ib{width:44px;height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;font-size:22px;color:var(--text);flex:none}
 .ib:active{background:var(--raise)}
 .hide{display:none!important}
+a.ib.libl{color:var(--amber);text-decoration:none;width:34px;margin:0 -6px}
 
 /* Top bar */
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;height:calc(var(--top) + env(safe-area-inset-top));padding:env(safe-area-inset-top) 10px 0;background:rgba(23,30,51,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(58,70,104,.6)}
@@ -273,6 +274,7 @@ body.home .toast{bottom:calc(76px + env(safe-area-inset-bottom))}
   <button class="ib hide" id="back" aria-label="Back to Sundays">‹</button>
   <div class="tt"><b id="t1">MFGC Song Timeline</b><small id="t2">Makerere Full Gospel Church</small></div>
   <div class="pill" id="prog"><i></i><span id="progT">…</span></div>
+  <a class="ib libl" href="library.html" aria-label="Song Library" title="Song Library"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M9 3v12.3A3.5 3.5 0 1 0 11 18.5V8h8V3z"/></svg></a>
   <button class="ib" id="menu" aria-label="More">⋮</button>
 </header>
 
